@@ -1,0 +1,323 @@
+{
+  "projects": [
+    {
+      "id": "proj-101",
+      "title": "Quantum Neural Architectures for Multimodal Vision",
+      "domain": "Artificial Intelligence",
+      "abstract": "Investigating hybrid quantum-classical neural networks to enhance high-dimensional feature extraction in autonomous perception.",
+      "status": "In Progress",
+      "progress": 68,
+      "collaborators": [
+        "Dr. Aris Thorne",
+        "Sarah Lin, Ph.D.",
+        "Prof. Chen"
+      ],
+      "ownerId": "usr-1",
+      "createdAt": "2026-07-20T10:00:00Z"
+    },
+    {
+      "id": "proj-102",
+      "title": "Autonomous Deep Sea Biodiversity Genome Mapping",
+      "domain": "Bioinformatics",
+      "abstract": "Deploying autonomous underwater vehicles with real-time DNA sequencing to map uncharacterized abyssal organisms.",
+      "status": "Peer Review",
+      "progress": 92,
+      "collaborators": [
+        "Oceanographic Lab A",
+        "Elena Rostova"
+      ],
+      "ownerId": "usr-1",
+      "createdAt": "2026-07-22T14:30:00Z"
+    },
+    {
+      "id": "proj-103",
+      "title": "Scalable Perovskite Solar Cell Degradation Kinetics",
+      "domain": "Materials Science",
+      "abstract": "Analyzing moisture and thermal degradation pathways in large-area tandem perovskite-silicon photovoltaics.",
+      "status": "Published",
+      "progress": 100,
+      "collaborators": [
+        "Energy Materials Group"
+      ],
+      "ownerId": "usr-1",
+      "createdAt": "2026-07-15T09:15:00Z"
+    },
+    {
+      "id": "proj-104",
+      "title": "Zero-Knowledge Proof Protocols for Distributed Medical Records",
+      "domain": "Cybersecurity",
+      "abstract": "Designing zk-SNARK based cryptographic verification for decentralized patient health record access without privacy leaks.",
+      "status": "Draft",
+      "progress": 35,
+      "collaborators": [
+        "Crypto Privacy Lab"
+      ],
+      "ownerId": "usr-1",
+      "createdAt": "2026-07-28T16:00:00Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1786212446753",
+      "projectId": null,
+      "title": "Screenshot 2026-05-23 134311.png",
+      "fileUrl": "http://localhost:5000/uploads/undefined",
+      "fileType": "png",
+      "fileSize": "0.11 MB",
+      "summary": "Research manuscript uploaded for analysis.",
+      "extractedText": "",
+      "uploader": "Researcher",
+      "createdAt": "2026-08-08T18:07:26.753Z"
+    },
+    {
+      "id": "doc-1786195796135",
+      "projectId": null,
+      "title": "Screenshot 2026-08-08 185513.png",
+      "fileUrl": "http://localhost:5000/uploads/undefined",
+      "fileType": "png",
+      "fileSize": "0.27 MB",
+      "summary": "Research manuscript uploaded for analysis.",
+      "extractedText": "",
+      "uploader": "Researcher",
+      "createdAt": "2026-08-08T13:29:56.135Z"
+    },
+    {
+      "id": "doc-1786195616706",
+      "projectId": null,
+      "title": "WhatsApp Image 2026-06-18 at 12.50.50 PM.jpeg",
+      "fileUrl": "http://localhost:5000/uploads/undefined",
+      "fileType": "jpeg",
+      "fileSize": "0.08 MB",
+      "summary": "Research manuscript uploaded for analysis.",
+      "extractedText": "",
+      "uploader": "Researcher",
+      "createdAt": "2026-08-08T13:26:56.706Z"
+    },
+    {
+      "id": "doc-1786195597913",
+      "projectId": null,
+      "title": "WhatsApp Image 2026-07-04 at 2.31.25 PM.jpeg",
+      "fileUrl": "http://localhost:5000/uploads/undefined",
+      "fileType": "jpeg",
+      "fileSize": "0.08 MB",
+      "summary": "Research manuscript uploaded for analysis.",
+      "extractedText": "",
+      "uploader": "Researcher",
+      "createdAt": "2026-08-08T13:26:37.913Z"
+    },
+    {
+      "id": "doc-1786195356525",
+      "projectId": null,
+      "title": "photo .jpeg",
+      "fileUrl": "http://localhost:5000/uploads/undefined",
+      "fileType": "jpeg",
+      "fileSize": "0.01 MB",
+      "summary": "Research manuscript uploaded for analysis.",
+      "extractedText": "",
+      "uploader": "Researcher",
+      "createdAt": "2026-08-08T13:22:36.525Z"
+    },
+    {
+      "id": "doc-1",
+      "projectId": "proj-101",
+      "title": "Quantum_Neural_Architectures_Preprint_v2.pdf",
+      "fileUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+      "fileType": "pdf",
+      "fileSize": "3.4 MB",
+      "summary": "This paper proposes a 16-qubit parameterized quantum circuit coupled with a ResNet backbone, achieving a 14% accuracy gain on noisy visual datasets.",
+      "extractedText": "Abstract: We present Quantum-ResNet (QRN), a novel architecture combining variational quantum circuits with deep convolutional layers...",
+      "uploader": "Elena Rostova",
+      "createdAt": "2026-07-25T11:20:00Z"
+    },
+    {
+      "id": "doc-2",
+      "projectId": "proj-102",
+      "title": "Abyssal_DNA_Sequencing_Field_Notes_2026.docx",
+      "fileUrl": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1200&q=80",
+      "fileType": "docx",
+      "fileSize": "1.8 MB",
+      "summary": "Comprehensive expedition logs recording genomic samples collected at Mariana Trench depth of 8,400 meters.",
+      "extractedText": "Expedition Log: Sample #409 retrieved near hydrothermal vent exhibited novel enzyme thermal stability up to 115°C...",
+      "uploader": "Dr. Aris Thorne",
+      "createdAt": "2026-07-27T08:45:00Z"
+    },
+    {
+      "id": "doc-3",
+      "projectId": "proj-103",
+      "title": "Perovskite_Thermal_Stability_Data.csv",
+      "fileUrl": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1200&q=80",
+      "fileType": "dataset",
+      "fileSize": "12.5 MB",
+      "summary": "Time-series degradation metrics over 2,000 hours of continuous AM1.5G solar illumination.",
+      "extractedText": "Time(hrs),Efficiency(%),Temperature(C),Humidity(%)\n0,24.2,65,50\n500,23.8,65,50...",
+      "uploader": "Energy Materials Group",
+      "createdAt": "2026-07-29T15:10:00Z"
+    }
+  ],
+  "aiChats": [
+    {
+      "id": "chat-1791878538673",
+      "prompt": "Perform OCR and educational analysis on this study image titled: \"id\" under category \"Study Notes\". Give a short summary and key academic concepts.",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"Perform OCR and educational analysis on this study image titled: \"id\" under category \"Study Notes\". Give a short summary and key academic concepts.\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Image OCR",
+      "userId": null,
+      "createdAt": "2026-10-13T08:02:18.673Z"
+    },
+    {
+      "id": "chat-1791876441666",
+      "prompt": "hi",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"hi\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-10-13T07:27:21.666Z"
+    },
+    {
+      "id": "chat-1791876324729",
+      "prompt": "Perform OCR and educational analysis on this study image titled: \"peddi\" under category \"Study Notes\". Give a short summary and key academic concepts.",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"Perform OCR and educational analysis on this study image titled: \"peddi\" under category \"Study Notes\". Give a short summary and key academic concepts.\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Image OCR",
+      "userId": null,
+      "createdAt": "2026-10-13T07:25:24.729Z"
+    },
+    {
+      "id": "chat-1786283663511",
+      "prompt": "Perform OCR and educational analysis on this study image titled: \"peddi\" under category \"Diagrams & Flowcharts\". Give a short summary and key academic concepts.",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"Perform OCR and educational analysis on this study image titled: \"peddi\" under category \"Diagrams & Flowcharts\". Give a short summary and key academic concepts.\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Image OCR",
+      "userId": null,
+      "createdAt": "2026-08-09T13:54:23.511Z"
+    },
+    {
+      "id": "chat-1786283587364",
+      "prompt": "give me todays political news",
+      "response": "I'm **StudyHub AI**, a specialized educational assistant! 🎓\n\nI can only help with study-related topics, including:\n- 📚 **DSA & Programming** (Data Structures, Algorithms, Coding)\n- 🧪 **Core Subjects** (Math, Physics, Chemistry, Biology)\n- 💼 **Career Prep** (Interview, Resume, Aptitude)\n- 📝 **Academic Writing** (Research Papers, Essays, Reports)\n- 🗓️ **Study Planning** (Timetables, Roadmaps, Deadlines)\n- 🤖 **Tech Concepts** (AI, ML, Web Dev, Databases)\n- 📄 **Document Intelligence** (PDF Summaries, Quizzes, Flashcards)\n\nPlease ask me something related to your studies and I'll be happy to help! 😊",
+      "category": "Restricted",
+      "userId": null,
+      "createdAt": "2026-08-09T13:53:07.364Z"
+    },
+    {
+      "id": "chat-1786283567367",
+      "prompt": "computer networks playlists",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"computer networks playlists\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T13:52:47.367Z"
+    },
+    {
+      "id": "chat-1786283522720",
+      "prompt": "Perform comprehensive academic research on: \"Computer networks\".\nProvide:\n1. **Executive Summary & Background**\n2. **Current State of Research & Key Literature**\n3. **Core Methodologies & Algorithms**\n4. **Key Citations (IEEE & APA)**\n5. **Research Gaps & Future Directions**\n\nFormat cleanly with Markdown headers and bullet points.",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"Perform comprehensive academic research on: \"Computer networks\".\nProvide:\n1. **Executive Summary & Background**\n2. **Current State of Research & Key Literature**\n3. **Core Methodologies & Algorithms**\n4. **Key Citations (IEEE & APA)**\n5. **Research Gaps & Future Directions**\n\nFormat cleanly with Markdown headers and bullet points.\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Academic Research",
+      "userId": null,
+      "createdAt": "2026-08-09T13:52:02.720Z"
+    },
+    {
+      "id": "chat-1786283477562",
+      "prompt": "Act as an expert AI Study Planner. Create a detailed, high-yield exam preparation strategy based on these inputs:\n- Days left until exam: 14 days\n- Available daily study time: 4 hours/day\n- Other commitments: College classes, Labs & Assignments\n- Input Method: Manual Subject Selection\n- Focus Subjects/Topics: Data Structures & Algorithms, Operating Systems, Database Management\n\n\nPlease generate:\n1. **Daily Target Breakdown** (Day-by-day study focus)\n2. **Weekly Milestones & Key Topics**\n3. **Revision Schedule & Mock Test Days**\n4. **Buffer Days & Time Management Strategy**\nKeep it structured, clear, and actionable for a student.",
+      "response": "### 🧪 Educational Practice Quiz\n\n#### Question 1 (Multiple Choice)\n**What is the worst-case time complexity of QuickSort when using a naive pivot selection?**\n- A) (O(n))\n- B) (O(n log n))\n- C) (O(n^2))\n- D) (O(log n))\n\n<details>\n<summary><b>Click to View Answer & Explanation</b></summary>\n\n**Correct Answer: C) (O(n^2))**\n*Explanation*: When the array is already sorted and the first or last element is chosen as pivot, QuickSort produces highly unbalanced partitions resulting in (n) recursive calls, yielding (O(n^2)) complexity.\n</details>\n\n#### Question 2 (Short Answer)\n**Explain the key difference between Breadth-First Search (BFS) and Depth-First Search (DFS) in graph traversal.**\n\n<details>\n<summary><b>Click to View Answer & Explanation</b></summary>\n\n*Explanation*: BFS uses a Queue (FIFO) and explores nodes layer-by-layer, making it ideal for finding the shortest path in unweighted graphs. DFS uses a Stack (LIFO or Recursion) and explores deep down a path before backtracking, useful for topological sorting and cycle detection.\n</details>\n\n#### Question 3 (Coding Logic)\n**How do you detect a cycle in a Singly Linked List in O(n) time and O(1) space?**\n\n<details>\n<summary><b>Click to View Answer & Explanation</b></summary>\n\n*Explanation*: Use **Floyd's Cycle-Finding Algorithm (Tortoise and Hare)**. Initialize slow pointer moving 1 step and fast pointer moving 2 steps. If slow and fast meet, a cycle exists.\n</details>",
+      "category": "Study Planner",
+      "userId": null,
+      "createdAt": "2026-08-09T13:51:17.562Z"
+    },
+    {
+      "id": "chat-1786283307000",
+      "prompt": "what is DSA",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"what is DSA\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T13:48:27.000Z"
+    },
+    {
+      "id": "chat-1786280746669",
+      "prompt": "Perform comprehensive academic research on: \"dbms\".\nProvide:\n1. **Executive Summary & Background**\n2. **Current State of Research & Key Literature**\n3. **Core Methodologies & Algorithms**\n4. **Key Citations (IEEE & APA)**\n5. **Research Gaps & Future Directions**\n\nFormat cleanly with Markdown headers and bullet points.",
+      "response": "### 🎓 StudyHub AI Response\n\nRegarding: *\"Perform comprehensive academic research on: \"dbms\".\nProvide:\n1. **Executive Summary & Background**\n2. **Current State of Research & Key Literature**\n3. **Core Methodologies & Algorithms**\n4. **Key Citations (IEEE & APA)**\n5. **Research Gaps & Future Directions**\n\nFormat cleanly with Markdown headers and bullet points.\"*\n\n#### 📌 Overview & Core Principles\n- **Structured Learning**: Break complex topics down into 15-minute focused modules.\n- **Active Recall**: Test your memory regularly without looking at notes to strengthen retention.\n- **Spaced Repetition**: Review key concepts on Day 1, Day 3, Day 7, and Day 14 before exams.\n\n#### 💡 Recommended Next Steps:\n1. Ask me to **\"explain [topic] in detail\"** for comprehensive study notes.\n2. Request **\"5 practice quiz questions\"** or **\"flashcards\"** to test your knowledge.\n3. Upload an educational PDF to get document summaries and chapter breakdowns!",
+      "category": "Academic Research",
+      "userId": null,
+      "createdAt": "2026-08-09T13:05:46.669Z"
+    },
+    {
+      "id": "chat-1786279244010",
+      "prompt": "i want detailed notes of dsa",
+      "response": "**Data Structures & Algorithms (DSA)**\n\n📌 **Core Topics to Master:**\n- Arrays, Strings, Linked Lists\n- Stack, Queue, Deque\n- Trees (Binary, BST, AVL, Heap)\n- Graphs (BFS, DFS, Dijkstra, Floyd-Warshall)\n- Sorting (Merge, Quick, Heap Sort)\n- Dynamic Programming patterns\n\n💡 **Study Tip:** Practice on LeetCode/GFG — 2 problems/day consistently beats cramming!",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T12:40:44.010Z"
+    },
+    {
+      "id": "chat-1786279228962",
+      "prompt": "give me the list of dsa topics",
+      "response": "**Data Structures & Algorithms (DSA)**\n\n📌 **Core Topics to Master:**\n- Arrays, Strings, Linked Lists\n- Stack, Queue, Deque\n- Trees (Binary, BST, AVL, Heap)\n- Graphs (BFS, DFS, Dijkstra, Floyd-Warshall)\n- Sorting (Merge, Quick, Heap Sort)\n- Dynamic Programming patterns\n\n💡 **Study Tip:** Practice on LeetCode/GFG — 2 problems/day consistently beats cramming!",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T12:40:28.962Z"
+    },
+    {
+      "id": "chat-1786279198422",
+      "prompt": "How to crack coding interviews?",
+      "response": "**Career Preparation Guide**\n\n📄 **Resume Tips:**\n- Keep it 1 page for freshers\n- Quantify achievements (e.g., \"Improved performance by 40%\")\n- Tailor skills section to the job description\n\n💼 **Interview Prep:**\n- DSA: 150+ LeetCode problems (Easy: 40%, Medium: 50%, Hard: 10%)\n- CS Fundamentals: OS, DBMS, Networks, OOP concepts\n- HR: STAR method for behavioral questions",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T12:39:58.422Z"
+    },
+    {
+      "id": "chat-1786277165318",
+      "prompt": "what is DSA",
+      "response": "**Data Structures & Algorithms (DSA)**\n\n📌 **Core Topics to Master:**\n- Arrays, Strings, Linked Lists\n- Stack, Queue, Deque\n- Trees (Binary, BST, AVL, Heap)\n- Graphs (BFS, DFS, Dijkstra, Floyd-Warshall)\n- Sorting (Merge, Quick, Heap Sort)\n- Dynamic Programming patterns\n\n💡 **Study Tip:** Practice on LeetCode/GFG — 2 problems/day consistently beats cramming!\n\n_(Gemini AI is temporarily unavailable — this is a smart fallback response)_",
+      "category": "Study Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T12:06:05.318Z"
+    },
+    {
+      "id": "chat-1786276151450",
+      "prompt": "what is DSA",
+      "response": "### AI Research Assistant Analysis:\nRegarding your query on **\"what is DSA\"**:\n- **Key Insight**: Integrating multi-modal feature representations significantly improves contextual comprehension.\n- **Suggested Action**: Consider running ablation studies on your dataset to isolate key hyperparameter sensitivities.\n- **Next Steps**: Would you like me to draft an executive summary or generate hypothesis statements for your proposal?",
+      "category": "Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T11:49:11.450Z"
+    },
+    {
+      "id": "chat-1786275796432",
+      "prompt": "give me DSA  auestions pdf",
+      "response": "### AI Research Assistant Analysis:\nRegarding your query on **\"give me DSA  auestions pdf\"**:\n- **Key Insight**: Integrating multi-modal feature representations significantly improves contextual comprehension.\n- **Suggested Action**: Consider running ablation studies on your dataset to isolate key hyperparameter sensitivities.\n- **Next Steps**: Would you like me to draft an executive summary or generate hypothesis statements for your proposal?",
+      "category": "Q&A",
+      "userId": null,
+      "createdAt": "2026-08-09T11:43:16.432Z"
+    },
+    {
+      "id": "chat-1786263905224",
+      "prompt": "Hi",
+      "response": "### AI Research Assistant Analysis:\nRegarding your query on **\"Hi\"**:\n- **Key Insight**: Integrating multi-modal feature representations significantly improves contextual comprehension.\n- **Suggested Action**: Consider running ablation studies on your dataset to isolate key hyperparameter sensitivities.\n- **Next Steps**: Would you like me to draft an executive summary or generate hypothesis statements for your proposal?",
+      "category": "Q&A",
+      "createdAt": "2026-08-09T08:25:05.224Z"
+    },
+    {
+      "id": "chat-1786263867303",
+      "prompt": "how to know about ouy",
+      "response": "### AI Research Assistant Analysis:\nRegarding your query on **\"how to know about ouy\"**:\n- **Key Insight**: Integrating multi-modal feature representations significantly improves contextual comprehension.\n- **Suggested Action**: Consider running ablation studies on your dataset to isolate key hyperparameter sensitivities.\n- **Next Steps**: Would you like me to draft an executive summary or generate hypothesis statements for your proposal?",
+      "category": "Q&A",
+      "createdAt": "2026-08-09T08:24:27.303Z"
+    },
+    {
+      "id": "chat-1",
+      "prompt": "Can you summarize the primary research gap in quantum neural vision processing?",
+      "response": "The primary research gap lies in the barren plateau phenomenon during variational quantum circuit training and high decoherence rates when encoding high-resolution classical pixel data into quantum state spaces.",
+      "category": "Literature Review",
+      "createdAt": "2026-07-30T10:00:00Z"
+    }
+  ],
+  "user": {
+    "id": "usr-1",
+    "name": "Dr. Elena Rostova",
+    "email": "elena.rostova@inst-science.org",
+    "title": "Senior AI & Quantum Research Scientist",
+    "institution": "Institute for Advanced Research & Technology",
+    "bio": "Pioneering research at the intersection of quantum computing, deep neural vision systems, and autonomous scientific discovery.",
+    "researchInterests": [
+      "Quantum Machine Learning",
+      "Computer Vision",
+      "Neuro-symbolic AI",
+      "Bioinformatics"
+    ],
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ElenaRostova"
+  }
+}
